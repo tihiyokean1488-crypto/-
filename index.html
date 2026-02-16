@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Кибер-Бабушка 2077</title>
+    <script src="https://yandex.ru/games/sdk/v2"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="main-menu" class="overlay">
+            <h1 class="neon-text">ДАЧА 2077</h1>
+            <button id="btn-start" class="btn-main">ИГРАТЬ</button>
+            <button id="btn-how" class="btn-secondary">ИНСТРУКЦИЯ</button>
+        </div>
+
+        <div id="instruction-modal" class="overlay hidden">
+            <div class="modal-content">
+                <h2>ВЫБЕРИ УПРАВЛЕНИЕ</h2>
+                <div class="device-select">
+                    <button class="control-btn" id="ctrl-pc" onclick="setControl('pc')">💻 ПК</button>
+                    <button class="control-btn" id="ctrl-mobile" onclick="setControl('mobile')">📱 ТЕЛЕФОН</button>
+                    <button class="control-btn" id="ctrl-console" onclick="setControl('console')">🎮 КОНСОЛЬ</button>
+                </div>
+                <p id="instruction-text">Нажми на кнопку выше, чтобы увидеть подсказки.</p>
+                <button id="btn-close-how" class="btn-main">К БОЮ!</button>
+            </div>
+        </div>
+
+        <div id="settings-panel">
+            <button id="btn-mute">🎵</button>
+            <button id="btn-fullscreen">📺</button>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
